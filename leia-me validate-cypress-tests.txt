@@ -1,0 +1,18 @@
+Coloque no package.json
+
+{
+  "scripts": {
+    "check:tests": "node scripts/validate-cypress-tests.mjs"
+  }
+}
+
+--------------------------
+
+No GitHub Actions (PR/CI)
+
+No seu .github/workflows/ci.yml, adicione um step depois do install:
+
+- name: Validate Cypress tests (minimal)
+  run: npm run check:tests
+
+--------------------------
